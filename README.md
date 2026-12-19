@@ -18,4 +18,4 @@ A product teardown of Yelp's local-discovery experience, told through the lens o
 
 ---
 
-   Part of my [product and data portfolio](https://portfolio-ishwarya6.vercel.app)
+   Part of my [product and data portfolio](https://ishwarya-gandamsetty.pages.dev)
